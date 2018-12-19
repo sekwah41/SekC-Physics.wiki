@@ -52,7 +52,7 @@ If these are missing a RagdollInvalidDataException will be thrown and the ragdol
 * `skeletonPoints` - The points of the ragdoll physics will be applied to
 * `constraints` - Array of pairs of skeletonPoint names creating lines that try to keep the two points a fixed distance apart
 ### Optional Data
-* `modelData`
-* `centerHeightOffset`
-* `entityScale`
-* `texture`
+* `modelData` - Info on how to render the model over the ragdoll
+* `centerHeightOffset` - Spawning height off the ground
+* `entityScale` - Scales everything including SkeletonPoint hitbox sizes
+* `texture` - Location of the resource to use for the model
