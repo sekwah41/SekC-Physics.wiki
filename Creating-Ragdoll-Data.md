@@ -21,9 +21,26 @@ If you are adding data for an entity though you will have to supply the full pac
 
 ## Ragdoll JSON
 ```JSON
-"package.Class": {
+"com.sekwah.angleworld.entity.TriangleManEntity": {
     "texture": ["modid", "texture/location.png"],
+    "centerHeightOffset" : 24,
     "entityScale" : 1,
+    "skeletonPoints":{
+      "leftBottom" : [2,-23,0],
+      "rightBottom" : [-2,-23,0],
+      "top" : [0,7,0]
+    },
+    "constraints":[
+      ["leftBottom", "rightBottom"],
+      ["leftBottom", "top"],
+      ["rightBottom", "top"]
+    ],
+    "triangles":{
+      "body": ["top", "leftBottom", "rightBottom"]
+    },
+    "modelData":{
+      ...
+    }
   }
 ```
 ### Registration order and overwriting entries
@@ -32,8 +49,8 @@ Names must be unique within the same file however if they are from different fil
 You can only inherit data from entries within the same file and if the file you are inheriting from has all of the necessary tags you can leave the rest of the entry blank or overwrite some :)
 ### Needed Data
 If these are missing a RagdollInvalidDataException will be thrown and the ragdoll will be ignored. Even if you supply them but leave them empty it will be fine
-* `skeletonPoints`
-* `constraints`
+* `skeletonPoints` - The points of the ragdoll physics will be applied to
+* `constraints` - Array of pairs of skeletonPoint names creating lines that try to keep the two points a fixed distance apart
 ### Optional Data
 * `modelData`
 * `centerHeightOffset`
