@@ -30,6 +30,11 @@ Names must be unique within the same file however if they are from different fil
 ### Inheritance behavior
 You can only inherit data from entries within the same file and if the file you are inheriting from has all of the necessary tags you can leave the rest of the entry blank or overwrite some :)
 ### Needed Data
-If these are missing a RagdollInvalidDataException will be thrown and the ragdoll will be ignored
-* A ragdoll must have at least 1 point to not throw a 
+If these are missing a RagdollInvalidDataException will be thrown and the ragdoll will be ignored. Even if you supply them but leave them empty it will be fine
+* skeletonPoints
+* constraints
 ### Optional Data
+* modelData
+* centerHeightOffset
+* entityScale
+* texture
