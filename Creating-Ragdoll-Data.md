@@ -21,7 +21,7 @@ If you are adding data for an entity though you will have to supply the full pac
 
 ## Ragdoll JSON
 ```JSON
-"com.sekwah.angleworld.entity.TriangleManEntity": {
+"com.sekwah.angleworld.entity.TriangleMan": {
     "texture": ["modid", "texture/location.png"],
     "centerHeightOffset" : 24,
     "entityScale" : 1,
