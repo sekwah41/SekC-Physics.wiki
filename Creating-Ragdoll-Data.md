@@ -23,6 +23,7 @@ If you are adding data for an entity though you will have to supply the full pac
 ```JSON
 "package.Class": {
     "texture": ["modid", "texture/location.png"],
+    "entityScale" : 1,
   }
 ```
 ### Registration order and overwriting entries
@@ -31,10 +32,10 @@ Names must be unique within the same file however if they are from different fil
 You can only inherit data from entries within the same file and if the file you are inheriting from has all of the necessary tags you can leave the rest of the entry blank or overwrite some :)
 ### Needed Data
 If these are missing a RagdollInvalidDataException will be thrown and the ragdoll will be ignored. Even if you supply them but leave them empty it will be fine
-* skeletonPoints
-* constraints
+* `skeletonPoints`
+* `constraints`
 ### Optional Data
-* modelData
-* centerHeightOffset
-* entityScale
-* texture
+* `modelData`
+* `centerHeightOffset`
+* `entityScale`
+* `texture`
