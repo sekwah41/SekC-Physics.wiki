@@ -21,7 +21,14 @@ If you are adding data for an entity though you will have to supply the full pac
 
 ## Ragdoll JSON
 ```JSON
-"com.sekwah.modid.entity.BigScaryMonster": {
-    ...
+"package.Class": {
+    "texture": ["modid", "texture/location.png"],
   }
 ```
+### Registration order and overwriting entries
+Names must be unique within the same file however if they are from different files the last one to register will overwrite the others so if you have a mod that alters the player or a mobs model you can overwrite the data for that entity just by making one yourself.
+### Inheritance behavior
+You can only inherit data from entries within the same file and if the file you are inheriting from has all of the necessary tags you can leave the rest of the entry blank or overwrite some :)
+### Needed Data (if these are missing a RagdollInvalidDataException will be thrown and the ragdoll will be ignored)
+* A ragdoll must have at least 1 point to not throw a 
+### Optional Data
