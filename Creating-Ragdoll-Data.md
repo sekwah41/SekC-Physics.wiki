@@ -1,5 +1,8 @@
 The ragdoll file consists of a few parts. This page will break down each section. You should know how to use JSON but it should be pretty self explanatory.
 
+# Important
+If you are trying to reference files from vanilla there is the problem of files and fields changing (such as body part names in the file) so for the main files we will be creating a mapping index for simplified names for each. Atm this only supports models and entities listed in [this](https://github.com/sekwah41/SekC-Physics/blob/master/src/main/java/com/sekwah/sekcphysics/ragdoll/generation/runtime/VanillaModelMapping.java) file(change branch for forge when supported). If you need to use a vanilla model you are free to copy any data from the minecraft.json inside SekCPhysics if I don't have it all mapped by then.
+
 ## Main file
 ```JSON
 {
